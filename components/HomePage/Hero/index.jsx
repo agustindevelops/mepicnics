@@ -1,0 +1,78 @@
+import Image from "next/image";
+import Grid from "@mui/material/Grid";
+import Typography from "@mui/material/Typography";
+import ArrowDownward from "@mui/icons-material/ArrowDownward";
+import Button from "@components/Button";
+
+const Hero = ({ imgSrc, imgAlt, title, subtitle }) => {
+  return (
+    <Grid
+      component="section"
+      container
+      sx={{
+        position: `relative`,
+        height: "100vh",
+        width: `99vw`,
+        overflow: `hidden`,
+      }}
+    >
+      <Image src={imgSrc} alt={imgAlt} layout="fill" objectFit="cover" />
+      <Grid
+        container
+        sx={{
+          position: "absolute",
+          inset: 0,
+          backgroundColor: "rgb(85,72,87,.3)",
+        }}
+      >
+        <Grid
+          container
+          item
+          flexDirection="column"
+          justifyContent="center"
+          alignItems="center"
+        >
+          <img
+            src={`/circle-logo.png`}
+            loading="lazy"
+            style={{
+              borderBottomLeftRadius: 4,
+              borderBottomRightRadius: 4,
+              width: "20rem",
+            }}
+            width={"100%"}
+          />
+          {/*<Typography*/}
+          {/*  variant="h1"*/}
+          {/*  align="center"*/}
+          {/*  gutterBottom*/}
+          {/*  sx={{*/}
+          {/*    color: "secondary.main",*/}
+          {/*    fontWeight: 400,*/}
+          {/*  }}*/}
+          {/*>*/}
+          {/*  {title}*/}
+          {/*</Typography>*/}
+          <Typography
+            component="p"
+            variant="h3"
+            align="center"
+            color="common.white"
+            sx={{
+              mb: 10,
+            }}
+          >
+            {subtitle}
+          </Typography>
+          <Button.Book />
+          <Typography component="p" variant="h6" color="secondary" gutterBottom>
+            Scroll
+          </Typography>
+          <ArrowDownward fontSize="large" color="secondary" />
+        </Grid>
+      </Grid>
+    </Grid>
+  );
+};
+
+export default Hero;

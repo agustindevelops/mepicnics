@@ -1,0 +1,26 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model Question {
+    id              String      @id @default(uuid())
+    contactMethod   String
+    contactData     String
+    question        String      @db.MediumText
+    createdAt       DateTime    @default(now())
+    updatedAt       DateTime    @updatedAt
+}
+
+model ValentineDate {
+    id              String      @id @default(uuid())
+    startTime       DateTime
+    endTime         DateTime
+    isBooked        Boolean     @default(false)
+    createdAt       DateTime    @default(now())
+    updatedAt       DateTime    @updatedAt
+}

@@ -1,0 +1,47 @@
+[[redirects]]
+  from = "https://morenitaexquisite.com/*"
+  to = "https://www.mepicnics.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://morenitaexquisite.com"
+  to = "https://www.mepicnics.com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.morenitaexquisite.com/*"
+  to = "https://www.mepicnics.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.morenitaexquisite.com"
+  to = "https://www.mepicnics.com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://mepicnics.netlify.app/*"
+  to = "https://www.mepicnics.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://mepicnics.netlify.app"
+  to = "https://www.mepicnics.com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.mepicnics.netlify.app/*"
+  to = "https://www.mepicnics.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.mepicnics.netlify.app"
+  to = "https://www.mepicnics.com"
+  status = 301
+  force = true
