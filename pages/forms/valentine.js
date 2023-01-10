@@ -21,10 +21,11 @@ const Valentine = ({ prices = [] }) => {
   return (
     <Container>
       <Paper className={classes.paper} elevation={3}>
-        <Typography variant={"h2"} textAlign={"center"} sx={{ mb: 5 }}>
-          {`Valentine's Day Booking`}
-        </Typography>
-        <Forms.Valentine data={{ prices, times }} />
+        <Typography variant={"h1"}> Coming Soon </Typography>
+        {/*<Typography variant={"h2"} textAlign={"center"} sx={{ mb: 5 }}>*/}
+        {/*  {`Valentine's Day Booking`}*/}
+        {/*</Typography>*/}
+        {/*<Forms.Valentine data={{ prices, times }} />*/}
       </Paper>
     </Container>
   );
