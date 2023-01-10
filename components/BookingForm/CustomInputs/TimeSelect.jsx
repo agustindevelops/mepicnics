@@ -87,7 +87,7 @@ const TimeSelect = ({ name = "", options = [] }) => {
 
 const checkIfTooSoon = (date = new Date(), timeRestriction = 0) => {
   const today = new Date();
-  const diff = date.getTime() - today.getTime();
+  const diff = today.getTime() - date.getTime();
   return diff < timeRestriction;
 };
 

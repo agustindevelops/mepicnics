@@ -3,7 +3,7 @@ import { loadStripe } from "@stripe/stripe-js";
 
 const createStripeSession = async (items, extraInfo) => {
   const session = await createCheckoutSession({
-    success_url: `${process.env.URL}/thanks`,
+    success_url: `${process.env.NEXT_PUBLIC_URL}/thanks`,
     cancel_url: window.location.href,
     line_items: items,
     payment_method_types: ["card"],

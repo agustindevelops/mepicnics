@@ -11,9 +11,7 @@ const Valentine = ({ prices = [] }) => {
 
   useEffect(() => {
     const fetchTimes = async () => {
-      let data = await fetch(
-        `${process.env.URL}/api/client/valentine/getAvailableDates`
-      );
+      let data = await fetch(`/api/client/valentine/getAvailableDates`);
       data = await data.json();
       setTimes(data ? data : []);
     };

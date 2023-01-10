@@ -1,6 +1,4 @@
-const { PrismaClient } = require("@prisma/client");
-
-const prisma = new PrismaClient();
+import prisma from "prisma/client";
 
 export const getAvailableDates = async (_, res) => {
   return await prisma.valentineDate.findMany({

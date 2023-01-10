@@ -53,7 +53,7 @@ const AskUs = () => {
 
 const onSubmit = async (data, setStatus, router) => {
   data.contactData = data[data.contactMethod];
-  const res = await fetch(`${process.env.URL}/api/client/question/post`, {
+  const res = await fetch(`/api/client/question/post`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(data),

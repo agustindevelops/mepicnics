@@ -1,12 +1,11 @@
 const { PrismaClient } = require("@prisma/client");
-
 const prisma = new PrismaClient();
 
-const dates = [11, 12, 13, 14];
+const dates = [9, 10, 11, 12, 13, 14];
 const times = [
-  { start: { hours: 10, minutes: 30 }, end: { hours: 12, minutes: 0 } },
-  { start: { hours: 13, minutes: 0 }, end: { hours: 14, minutes: 30 } },
-  { start: { hours: 15, minutes: 30 }, end: { hours: 17, minutes: 0 } },
+  { start: { hours: 10, minutes: 0 }, end: { hours: 12, minutes: 0 } },
+  { start: { hours: 13, minutes: 0 }, end: { hours: 15, minutes: 0 } },
+  { start: { hours: 16, minutes: 0 }, end: { hours: 18, minutes: 0 } },
 ];
 
 const valentinesDates = [];
@@ -23,7 +22,7 @@ dates.forEach((d) => {
 async function main() {
   console.log(`Start seeding ...`);
   for (const date of valentinesDates) {
-    const contents = await prisma.valentineDate.create({
+    await prisma.valentineDate.create({
       data: date,
     });
   }

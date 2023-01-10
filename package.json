@@ -22,7 +22,7 @@
     "@mui/lab": "^5.0.0-alpha.51",
     "@mui/material": "^5.0.0-rc.1",
     "@mui/styles": "^5.0.1",
-    "@prisma/client": "^3.8.1",
+    "@prisma/client": "^4.8.1",
     "@stripe/stripe-js": "^1.21.1",
     "clsx": "^1.1.1",
     "date-fns": "^2.25.0",
@@ -45,7 +45,7 @@
     "eslint": "7.32.0",
     "eslint-config-next": "11.1.2",
     "prettier": "2.4.1",
-    "prisma": "^3.8.1",
+    "prisma": "^4.8.1",
     "ts-node": "^10.4.0"
   }
 }
