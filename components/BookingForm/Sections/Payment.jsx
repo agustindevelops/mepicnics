@@ -1,7 +1,6 @@
 import { Typography, Grid } from "@mui/material";
 import Layout from "@components/BookingForm/Sections/Layout";
 import CustomInput from "@components/BookingForm/CustomInputs";
-import React from "react";
 import * as yup from "yup";
 
 const Payment = () => {

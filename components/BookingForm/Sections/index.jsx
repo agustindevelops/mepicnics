@@ -1,6 +1,6 @@
 import Payment from "./Payment";
 import Schedule from "./Schedule";
-import AddOns from "./AddOns";
+import Activities from "./Activities";
 import ContactInfo from "./ContactInfo";
 import Location from "./Location";
 import Packages from "./Packages";
@@ -10,11 +10,13 @@ import Question from "./Question";
 import Drink from "./Drink";
 import RosePop from "./RosePop";
 import TimeSlot from "./TimeSlot";
+import Decor from "./Decor";
 
 export {
   Payment,
   Schedule,
-  AddOns,
+  Activities,
+  Decor,
   ContactInfo,
   Location,
   Packages,

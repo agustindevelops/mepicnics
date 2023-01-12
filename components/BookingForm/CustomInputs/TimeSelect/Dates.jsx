@@ -1,6 +1,6 @@
 import { useFormContext } from "react-hook-form";
 import { Box, Button, Grid, Typography } from "@mui/material";
-import { displayDate, displayTime } from "@utilities/displayDate";
+import { displayTime } from "@utilities/displayDate";
 
 const Dates = ({ date, times, field }) => {
   const { setValue, trigger } = useFormContext();

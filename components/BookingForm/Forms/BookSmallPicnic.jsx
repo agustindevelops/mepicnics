@@ -1,6 +1,6 @@
 import Wizard from "../Wizard";
 import {
-  AddOns,
+  Activities,
   ContactInfo,
   Food,
   Location,
@@ -76,7 +76,7 @@ const createStripeSession = async (items, extraInfo) => {
 
 const FormSections = [
   Packages,
-  AddOns,
+  Activities,
   Food,
   Location,
   Schedule,

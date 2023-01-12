@@ -1,12 +1,15 @@
 import Wizard from "../Wizard";
 import {
-  AddOns,
+  Activities,
   Drink,
   LetterBoard,
   RosePop,
   ContactInfo,
   Payment,
   TimeSlot,
+  Food,
+  Location,
+  Decor,
 } from "@components/BookingForm/Sections";
 import { createStripeSession, organizeData } from "../utilities";
 
@@ -26,7 +29,10 @@ const Valentine = ({ data }) => {
 
 const FormSections = [
   TimeSlot,
-  AddOns,
+  Food,
+  Activities,
+  Decor,
+  Location,
   Drink,
   LetterBoard,
   RosePop,

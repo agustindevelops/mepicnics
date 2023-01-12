@@ -2,7 +2,6 @@ import { Typography, Grid } from "@mui/material";
 import CustomInput from "@components/BookingForm/CustomInputs";
 import Layout from "@components/BookingForm/Sections/Layout";
 import * as yup from "yup";
-import React from "react";
 import { useFormContext } from "react-hook-form";
 
 const Question = () => {
