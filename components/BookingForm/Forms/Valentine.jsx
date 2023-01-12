@@ -1,19 +1,21 @@
 import Wizard from "../Wizard";
 import {
-  AddOns,
-  Drink,
-  LetterBoard,
-  RosePop,
+  Activities,
+  ChalkBoard,
   ContactInfo,
   Payment,
   TimeSlot,
+  Food,
+  Location,
+  Decor,
+  Floral,
 } from "@components/BookingForm/Sections";
 import { createStripeSession, organizeData } from "../utilities";
 
 const Valentine = ({ data }) => {
   const valentinePackage = data.prices.find(
     ({ product: { metadata } }) =>
-      metadata.category === "package" && metadata.special
+      metadata.category === "package" && metadata.special === "valentine"
   );
   return (
     <Wizard
@@ -26,10 +28,12 @@ const Valentine = ({ data }) => {
 
 const FormSections = [
   TimeSlot,
-  AddOns,
-  Drink,
-  LetterBoard,
-  RosePop,
+  Food,
+  Activities,
+  Decor,
+  Floral,
+  Location,
+  ChalkBoard,
   ContactInfo,
   Payment,
 ];

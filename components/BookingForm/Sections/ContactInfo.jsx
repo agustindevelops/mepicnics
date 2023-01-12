@@ -1,4 +1,3 @@
-import React from "react";
 import Grid from "@mui/material/Grid";
 import Typography from "@mui/material/Typography";
 import CustomInput from "@components/BookingForm/CustomInputs";
@@ -70,8 +69,8 @@ const schema = yup
     phoneNumber: yup
       .string()
       .matches(/(?=.*?[A-Z0-9])[A-Z0-9 ()-]+/, "Must be only digits")
-      .min(17, "Must be exactly 10 digits")
-      .max(17, "Must be exactly 10 digits")
+      .min(15, "Must be exactly 10 digits")
+      .max(15, "Must be exactly 10 digits")
       .required(),
     phoneNumberConfirmation: yup
       .string()

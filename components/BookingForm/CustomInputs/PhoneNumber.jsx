@@ -1,6 +1,5 @@
-import React from "react";
 import { Controller, useFormContext } from "react-hook-form";
-import MuiPhoneNumber from "material-ui-phone-number";
+import { MuiTelInput, matchIsValidTel } from "mui-tel-input";
 
 const CustomPhoneNumber = ({ label = "Phone Number", name = "" }) => {
   const {
@@ -8,22 +7,25 @@ const CustomPhoneNumber = ({ label = "Phone Number", name = "" }) => {
     formState: { errors },
   } = useFormContext();
   return (
-    <Controller
-      control={control}
-      name={name}
-      render={({ field }) => (
-        <MuiPhoneNumber
-          defaultCountry={"us"}
-          label={label}
-          variant={"outlined"}
-          fullWidth
-          disableDropdown
-          error={!!errors?.[name]}
-          helperText={errors?.[name]?.message}
-          {...field}
-        />
-      )}
-    />
+    <>
+      <Controller
+        name={name}
+        control={control}
+        rules={{ validate: matchIsValidTel }}
+        render={({ field }) => {
+          return (
+            <MuiTelInput
+              {...field}
+              label={label}
+              forceCallingCode
+              error={!!errors?.[name]}
+              helperText={errors?.[name]?.message}
+              fullWidth
+            />
+          );
+        }}
+      />
+    </>
   );
 };
 

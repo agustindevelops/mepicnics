@@ -9,7 +9,7 @@ import Masonry from "react-masonry-css";
 import Stack from "@mui/material/Stack";
 import { getProducts } from "pages/api/stripe/getProducts";
 
-const Addons = ({ drinks = [], additional = [] }) => {
+const Addons = ({ additional = [] }) => {
   const classes = useStyles();
   return (
     <Container>
@@ -29,9 +29,6 @@ const Addons = ({ drinks = [], additional = [] }) => {
               columnClassName="my-masonry-grid_column"
             >
               {additional.map((item, i) => (
-                <Item {...item} key={`additional-items-${i}`} />
-              ))}
-              {drinks.map((item, i) => (
                 <Item {...item} key={`additional-items-${i}`} />
               ))}
             </Masonry>
@@ -73,17 +70,13 @@ const Item = ({ label, description, cost, images }) => (
 
 export async function getStaticProps() {
   const prices = await getProducts();
-  const drinks = prices
-    .filter(({ product }) => product.metadata.category === "drink")
-    .map(({ product: { name, description, images }, unit_amount }) => ({
-      label: name,
-      description,
-      images,
-      cost: unit_amount,
-    }));
 
   const additional = prices
-    .filter(({ product }) => product.metadata.category === "additional")
+    .filter(({ product }) =>
+      ["activity", "decor", "floral", "food", "drink"].includes(
+        product.metadata.category
+      )
+    )
     .map(({ product: { name, description, images }, unit_amount }) => ({
       label: name,
       description,
@@ -92,7 +85,7 @@ export async function getStaticProps() {
     }));
 
   return {
-    props: { drinks, additional },
+    props: { additional },
   };
 }
 

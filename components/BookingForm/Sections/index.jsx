@@ -1,26 +1,30 @@
 import Payment from "./Payment";
 import Schedule from "./Schedule";
-import AddOns from "./AddOns";
+import Activities from "./Activities";
 import ContactInfo from "./ContactInfo";
 import Location from "./Location";
 import Packages from "./Packages";
 import Food from "./Food";
-import LetterBoard from "./LetterBoard";
+import ChalkBoard from "./ChalkBoard";
 import Question from "./Question";
 import Drink from "./Drink";
 import RosePop from "./RosePop";
 import TimeSlot from "./TimeSlot";
+import Decor from "./Decor";
+import Floral from "./Floral";
 
 export {
   Payment,
   Schedule,
-  AddOns,
+  Activities,
+  Decor,
+  Floral,
   ContactInfo,
   Location,
   Packages,
   Food,
   Drink,
-  LetterBoard,
+  ChalkBoard,
   RosePop,
   Question,
   TimeSlot,

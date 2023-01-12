@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import Wizard from "../Wizard";
 import { Question } from "@components/BookingForm/Sections";
 import { Snackbar, Alert } from "@mui/material";

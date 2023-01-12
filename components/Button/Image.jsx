@@ -19,7 +19,7 @@ const CustomImageButton = ({ image: { title = "", url = "", method } }) => {
 
 const ImageButton = styled(ButtonBase)(({ theme }) => ({
   position: "relative",
-  height: 500,
+  height: 1100,
   [theme.breakpoints.down("sm")]: {
     width: "100% !important", // Overrides inline-style
     height: 350,

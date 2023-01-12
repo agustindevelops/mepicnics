@@ -8,6 +8,7 @@ import theme from "../styles/theme";
 import Header from "@components/Layout/Header";
 import Footer from "@components/Layout/Footer";
 import Grid from "@mui/material/Grid";
+import { GoogleAnalytics } from "nextjs-google-analytics";
 
 // Client-side cache, shared for the whole session of the user in the browser.
 const clientSideEmotionCache = createEmotionCache();
@@ -34,6 +35,7 @@ export default function MyApp(props) {
             <Header />
           </Grid>
           <Grid item>
+            <GoogleAnalytics trackPageViews />
             <Component {...pageProps} />
           </Grid>
           <Grid item>
