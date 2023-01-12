@@ -5,7 +5,7 @@ import ContactInfo from "./ContactInfo";
 import Location from "./Location";
 import Packages from "./Packages";
 import Food from "./Food";
-import LetterBoard from "./LetterBoard";
+import ChalkBoard from "./ChalkBoard";
 import Question from "./Question";
 import Drink from "./Drink";
 import RosePop from "./RosePop";
@@ -24,7 +24,7 @@ export {
   Packages,
   Food,
   Drink,
-  LetterBoard,
+  ChalkBoard,
   RosePop,
   Question,
   TimeSlot,

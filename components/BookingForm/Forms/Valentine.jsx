@@ -1,9 +1,7 @@
 import Wizard from "../Wizard";
 import {
   Activities,
-  Drink,
-  LetterBoard,
-  RosePop,
+  ChalkBoard,
   ContactInfo,
   Payment,
   TimeSlot,
@@ -17,7 +15,7 @@ import { createStripeSession, organizeData } from "../utilities";
 const Valentine = ({ data }) => {
   const valentinePackage = data.prices.find(
     ({ product: { metadata } }) =>
-      metadata.category === "package" && metadata.special
+      metadata.category === "package" && metadata.special === "valentine"
   );
   return (
     <Wizard
@@ -35,7 +33,7 @@ const FormSections = [
   Decor,
   Floral,
   Location,
-  LetterBoard,
+  ChalkBoard,
   ContactInfo,
   Payment,
 ];

@@ -7,7 +7,7 @@ import {
   Packages,
   Payment,
   Schedule,
-  LetterBoard,
+  ChalkBoard,
 } from "@components/BookingForm/Sections";
 import { createCheckoutSession } from "next-stripe/client";
 import { loadStripe } from "@stripe/stripe-js";
@@ -52,7 +52,7 @@ const organizeData = (data) => {
     date: data.dateAndTime,
     allergies: data.allergies,
     comments: data.comments,
-    letterBoard: data.letterBoard,
+    chalkBoard: data.chalkBoard,
     term: data.term,
     photoPermission: data.photoPermission,
   };
@@ -80,7 +80,7 @@ const FormSections = [
   Food,
   Location,
   Schedule,
-  LetterBoard,
+  ChalkBoard,
   ContactInfo,
   Payment,
 ];

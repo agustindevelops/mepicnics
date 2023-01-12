@@ -3,7 +3,7 @@ import CustomInput from "@components/BookingForm/CustomInputs";
 import Layout from "@components/BookingForm/Sections/Layout";
 import * as yup from "yup";
 
-const LetterBoard = () => {
+const ChalkBoard = () => {
   return (
     <Layout defaultValues={defaultValues} validationSchema={schema}>
       <Grid container flexDirection={"column"} spacing={2}>
@@ -14,7 +14,7 @@ const LetterBoard = () => {
         </Grid>
         <Grid item>
           <CustomInput.TextField
-            name={"letterBoard"}
+            name={"chalkBoard"}
             label={`Write your message below (short and sweet please :)`}
           />
         </Grid>
@@ -32,10 +32,10 @@ const LetterBoard = () => {
 const schema = yup
   .object()
   .shape({
-    letterBoard: yup.string().max(50),
+    chalkBoard: yup.string().max(50),
   })
   .required();
 
-const defaultValues = { letterBoard: "", comments: "" };
+const defaultValues = { chalkBoard: "", comments: "" };
 
-export default LetterBoard;
+export default ChalkBoard;

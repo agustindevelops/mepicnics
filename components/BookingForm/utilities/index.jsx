@@ -1,5 +1,6 @@
 import { createCheckoutSession } from "next-stripe/client";
 import { loadStripe } from "@stripe/stripe-js";
+import _ from "lodash";
 
 const createStripeSession = async (items, extraInfo) => {
   const session = await createCheckoutSession({
@@ -18,22 +19,16 @@ const createStripeSession = async (items, extraInfo) => {
 };
 
 const organizeData = (data, packagePrice) => {
-  const items = [
-    { price: packagePrice, quantity: 1 },
-    ...data.drink.map((addon) => ({
-      price: addon,
-      quantity: 1,
-    })),
-    ...data.addons.map((addon) => ({
-      price: addon,
-      quantity: 1,
-    })),
-  ];
+  console.log({ data, packagePrice });
+
+  const listOfPrices = Object.values(data)
+    .filter((val) => _.isArray(val))
+    .map(([price]) => ({ price, quantity: 1 }));
+  const items = [{ price: packagePrice, quantity: 1 }, ...listOfPrices];
   const extraInfo = {
     timeSlot: data.timeSlot,
     firstInitial: data.firstInitial,
     secondInitial: data.secondInitial,
-    roseMessage: data.roseMessage,
     firstName: data.firstName,
     lastName: data.lastName,
     email: data.email,
@@ -43,8 +38,9 @@ const organizeData = (data, packagePrice) => {
     date: data.dateAndTime,
     allergies: data.allergies,
     comments: data.comments,
-    letterBoard: data.letterBoard,
+    chalkBoard: data.chalkBoard,
     term: data.term,
+    refundPolicy: data.refundPolicy,
     photoPermission: data.photoPermission,
   };
   return { items, extraInfo };
