@@ -11,12 +11,14 @@ import Drink from "./Drink";
 import RosePop from "./RosePop";
 import TimeSlot from "./TimeSlot";
 import Decor from "./Decor";
+import Floral from "./Floral";
 
 export {
   Payment,
   Schedule,
   Activities,
   Decor,
+  Floral,
   ContactInfo,
   Location,
   Packages,

@@ -9,7 +9,7 @@ const LetterBoard = () => {
       <Grid container flexDirection={"column"} spacing={2}>
         <Grid item>
           <Typography variant={"h3"}>
-            Do you want a special message on your letter board?
+            Do you want a special message on your chalk board?
           </Typography>
         </Grid>
         <Grid item>
@@ -32,7 +32,7 @@ const LetterBoard = () => {
 const schema = yup
   .object()
   .shape({
-    letterBoard: yup.string().max(40),
+    letterBoard: yup.string().max(50),
   })
   .required();
 

@@ -10,6 +10,7 @@ import {
   Food,
   Location,
   Decor,
+  Floral,
 } from "@components/BookingForm/Sections";
 import { createStripeSession, organizeData } from "../utilities";
 
@@ -32,10 +33,9 @@ const FormSections = [
   Food,
   Activities,
   Decor,
+  Floral,
   Location,
-  Drink,
   LetterBoard,
-  RosePop,
   ContactInfo,
   Payment,
 ];
