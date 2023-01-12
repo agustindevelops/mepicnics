@@ -15,9 +15,11 @@ const TimeSlot = () => {
     <Layout defaultValues={{ timeSlot: "" }} validationSchema={schema}>
       <Grid container flexDirection={"column"} spacing={2}>
         <Grid item>
-          <Typography variant={"h3"}>Please Pick Your Time Slot</Typography>
+          <Typography variant={"h3"} sx={{ textDecoration: "underline" }}>
+            Please Pick Your Time Slot
+          </Typography>
         </Grid>
-        <Grid item alignSelf={"center"}>
+        <Grid item alignSelf={"center"} margin={2}>
           {times.length ? (
             <CustomInput.TimeSelect name={"timeSlot"} options={times} />
           ) : (

@@ -32,15 +32,16 @@ const Hero = ({ imgSrc, imgAlt, title, subtitle }) => {
           justifyContent="center"
           alignItems="center"
         >
-          <img
+          <Image
             src={`/circle-logo.png`}
             loading="lazy"
+            width={"200rem"}
+            height={"200rem"}
             style={{
               borderBottomLeftRadius: 4,
               borderBottomRightRadius: 4,
               width: "20rem",
             }}
-            width={"100%"}
           />
           {/*<Typography*/}
           {/*  variant="h1"*/}
