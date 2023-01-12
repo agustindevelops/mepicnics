@@ -10,7 +10,7 @@ const Valentine = () => {
   const router = useRouter();
   const images = [
     {
-      url: "/valentines-package.jpg",
+      url: "/valentines-package.png",
       title: "Valentines Day Special",
       method: () => router.push("/forms/valentine"),
       content: (

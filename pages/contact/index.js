@@ -26,7 +26,7 @@ const ContactPage = () => {
               <InLine label={"Email:"} content={"me.picnics@gmail.com"} />
             </Grid>
             <Grid item>
-              <InLine label={"Phone:"} content={"(512) 537-0942"} />
+              <InLine label={"Phone:"} content={"(210) 802-5661"} />
             </Grid>
             <Grid item>
               <InLine
