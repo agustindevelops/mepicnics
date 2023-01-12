@@ -19,8 +19,6 @@ const createStripeSession = async (items, extraInfo) => {
 };
 
 const organizeData = (data, packagePrice) => {
-  console.log({ data, packagePrice });
-
   const listOfPrices = Object.values(data)
     .filter((val) => _.isArray(val))
     .map(([price]) => ({ price, quantity: 1 }));

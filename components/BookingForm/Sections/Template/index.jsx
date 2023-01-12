@@ -10,7 +10,7 @@ const Template = ({
   title,
   name,
   type,
-  defaultValues = { [name]: [] },
+  defaultValues = { [name]: type === "RadioList" ? "" : [] },
   schema,
   children,
 }) => {
@@ -26,7 +26,7 @@ const Template = ({
   );
 
   return (
-    <Layout defaultValues={defaultValues} schema={schema}>
+    <Layout defaultValues={defaultValues} validationSchema={schema}>
       <Grid container flexDirection={"column"} spacing={2}>
         <Grid item>
           <Typography variant={"h3"}>{title}</Typography>
