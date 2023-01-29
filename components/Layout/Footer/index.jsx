@@ -1,6 +1,5 @@
 import { Box, Typography, Stack } from "@mui/material";
 import MuiNextLink from "@components/Layout/Header/MuiNextLink";
-import { Facebook, Instagram, Twitter } from "@mui/icons-material";
 
 const Footer = () => {
   return (
@@ -20,7 +19,7 @@ const Footer = () => {
           target="_blank"
           rel="noopener noreferrer"
         >
-          <Facebook fontSize="large" />
+          Facebook
         </MuiNextLink>
         <MuiNextLink
           sx={{ textDecoration: "none", color: "common.white" }}
@@ -28,7 +27,7 @@ const Footer = () => {
           target="_blank"
           rel="noopener noreferrer"
         >
-          <Instagram fontSize="large" />
+          Instagram
         </MuiNextLink>
         <MuiNextLink
           sx={{ textDecoration: "none", color: "common.white" }}
@@ -36,7 +35,7 @@ const Footer = () => {
           target="_blank"
           rel="noopener noreferrer"
         >
-          <Twitter fontSize="large" />
+          Twitter
         </MuiNextLink>
       </Stack>
       <Typography align="center" color="common.white">
