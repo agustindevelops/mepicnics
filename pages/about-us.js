@@ -5,18 +5,21 @@ import { useTheme } from "@mui/material/styles";
 import Grid from "@mui/material/Grid";
 import useMediaQuery from "@mui/material/useMediaQuery";
 import { Typography } from "@mui/material";
+import Layout from "@components/Layout";
 
 const AboutUs = () => {
   const classes = useStyles();
   const isDesktopView = useMediaQuery("(min-width:960px)");
   return (
-    <Container>
-      <Paper className={classes.paper} elevation={3}>
-        <Grid container>
-          {isDesktopView ? <DesktopView /> : <MobileView />}
-        </Grid>
-      </Paper>
-    </Container>
+    <Layout>
+      <Container>
+        <Paper className={classes.paper} elevation={3}>
+          <Grid container>
+            {isDesktopView ? <DesktopView /> : <MobileView />}
+          </Grid>
+        </Paper>
+      </Container>
+    </Layout>
   );
 };
 

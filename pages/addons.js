@@ -8,34 +8,37 @@ import formatToCurrency from "@utilities/formatToCurrency";
 import Masonry from "react-masonry-css";
 import Stack from "@mui/material/Stack";
 import { getProducts } from "pages/api/stripe/getProducts";
+import Layout from "@components/Layout";
 
 const Addons = ({ additional = [] }) => {
   const classes = useStyles();
   return (
-    <Container>
-      <Paper className={classes.paper} elevation={3}>
-        <Grid container spacing={2}>
-          <Grid item>
-            <Typography variant={"h2"}>Addons</Typography>
+    <Layout>
+      <Container>
+        <Paper className={classes.paper} elevation={3}>
+          <Grid container spacing={2}>
+            <Grid item>
+              <Typography variant={"h2"}>Addons</Typography>
+            </Grid>
+            <Grid item xs={12}>
+              <Masonry
+                breakpointCols={{
+                  default: 3,
+                  720: 2,
+                  480: 1,
+                }}
+                className="my-masonry-grid"
+                columnClassName="my-masonry-grid_column"
+              >
+                {additional.map((item, i) => (
+                  <Item {...item} key={`additional-items-${i}`} />
+                ))}
+              </Masonry>
+            </Grid>
           </Grid>
-          <Grid item xs={12}>
-            <Masonry
-              breakpointCols={{
-                default: 3,
-                720: 2,
-                480: 1,
-              }}
-              className="my-masonry-grid"
-              columnClassName="my-masonry-grid_column"
-            >
-              {additional.map((item, i) => (
-                <Item {...item} key={`additional-items-${i}`} />
-              ))}
-            </Masonry>
-          </Grid>
-        </Grid>
-      </Paper>
-    </Container>
+        </Paper>
+      </Container>
+    </Layout>
   );
 };
 

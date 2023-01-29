@@ -2,15 +2,18 @@ import { Container, Paper } from "@mui/material";
 import { makeStyles } from "@mui/styles";
 import { useTheme } from "@mui/material/styles";
 import Valentine from "@components/Package/Valentine";
+import Layout from "@components/Layout";
 
 const Forms = () => {
   const classes = useStyles();
   return (
-    <Container>
-      <Paper className={classes.paper} elevation={3}>
-        <Valentine />
-      </Paper>
-    </Container>
+    <Layout>
+      <Container>
+        <Paper className={classes.paper} elevation={3}>
+          <Valentine />
+        </Paper>
+      </Container>
+    </Layout>
   );
 };
 

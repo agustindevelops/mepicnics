@@ -1,10 +1,13 @@
 import { Typography } from "@mui/material";
+import Layout from "@components/Layout";
 
 const Thanks = () => {
   return (
-    <Typography variant={"h1"} textAlign={"center"} margin={8}>
-      Thank You!
-    </Typography>
+    <Layout>
+      <Typography variant={"h1"} textAlign={"center"} margin={8}>
+        Thank You!
+      </Typography>
+    </Layout>
   );
 };
 

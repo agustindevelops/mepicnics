@@ -1,4 +1,5 @@
 import { Container, Paper, Typography } from "@mui/material";
+import Layout from "@components/Layout";
 // import { makeStyles } from "@mui/styles";
 // import { useTheme } from "@mui/material/styles";
 // import Forms from "@components/BookingForm/Forms";
@@ -8,12 +9,14 @@ import { Container, Paper, Typography } from "@mui/material";
 const SmallPicnic = ({ calendarData = [], prices = [] }) => {
   // const classes = useStyles();
   return (
-    <Container>
-      <Paper elevation={3}>
-        <Typography variant={"h1"}> Coming Soon </Typography>
-        {/*<Forms.BookSmallPicnic data={{ calendarData, prices }} />*/}
-      </Paper>
-    </Container>
+    <Layout>
+      <Container>
+        <Paper elevation={3}>
+          <Typography variant={"h1"}> Coming Soon </Typography>
+          {/*<Forms.BookSmallPicnic data={{ calendarData, prices }} />*/}
+        </Paper>
+      </Container>
+    </Layout>
   );
 };
 //

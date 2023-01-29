@@ -4,18 +4,21 @@ import { useTheme } from "@mui/material/styles";
 import Forms from "@components/BookingForm/Forms";
 import { getProducts } from "@pages/api/stripe/getProducts";
 import { getAvailableDates } from "@pages/api/client/valentine/getAvailableDates";
+import Layout from "@components/Layout";
 
 const Valentine = ({ prices = [], bookings = [] }) => {
   const classes = useStyles();
   return (
-    <Container>
-      <Paper className={classes.paper} elevation={3}>
-        <Typography variant={"h2"} textAlign={"center"} sx={{ mb: 5 }}>
-          {`Valentine's Day Booking`}
-        </Typography>
-        <Forms.Valentine data={{ prices, times: bookings }} />
-      </Paper>
-    </Container>
+    <Layout>
+      <Container>
+        <Paper className={classes.paper} elevation={3}>
+          <Typography variant={"h2"} textAlign={"center"} sx={{ mb: 5 }}>
+            {`Valentine's Day Booking`}
+          </Typography>
+          <Forms.Valentine data={{ prices, times: bookings }} />
+        </Paper>
+      </Container>
+    </Layout>
   );
 };
 

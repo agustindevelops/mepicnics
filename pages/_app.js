@@ -25,23 +25,8 @@ export default function MyApp(props) {
       <ThemeProvider theme={theme}>
         {/* CssBaseline kickstart an elegant, consistent, and simple baseline to build upon. */}
         <CssBaseline />
-        <Grid
-          container
-          flexDirection={"column"}
-          justifyContent={"space-between"}
-          minHeight={"100vh"}
-        >
-          <Grid item>
-            <Header />
-          </Grid>
-          <Grid item>
-            <GoogleAnalytics trackPageViews />
-            <Component {...pageProps} />
-          </Grid>
-          <Grid item>
-            <Footer />
-          </Grid>
-        </Grid>
+        <GoogleAnalytics trackPageViews />
+        <Component {...pageProps} />
       </ThemeProvider>
     </CacheProvider>
   );

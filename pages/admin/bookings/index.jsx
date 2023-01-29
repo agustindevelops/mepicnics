@@ -1,10 +1,10 @@
 import { getAvailableDates } from "@pages/api/client/valentine/getAvailableDates";
-import { Container, Paper } from "@mui/material";
+import { Container, Paper, Typography } from "@mui/material";
 import Table from "@components/Table";
 import { makeStyles } from "@mui/styles";
 import { useTheme } from "@mui/material/styles";
 import { availableDates } from "@utilities/array/map";
-import Typography from "@mui/material/Typography";
+import Layout from "@components/Layout";
 
 export async function getServerSideProps() {
   const bookings = (await getAvailableDates()).map(availableDates);
@@ -16,12 +16,14 @@ export async function getServerSideProps() {
 const Bookings = ({ bookings }) => {
   const classes = useStyles();
   return (
-    <Container>
-      <Paper className={classes.paper} elevation={3}>
-        <Typography variant={"h2"}>Bookings</Typography>
-        <Table data={bookings} />
-      </Paper>
-    </Container>
+    <Layout>
+      <Container>
+        <Paper className={classes.paper} elevation={3}>
+          <Typography variant={"h2"}>Bookings</Typography>
+          <Table data={bookings} />
+        </Paper>
+      </Container>
+    </Layout>
   );
 };
 
