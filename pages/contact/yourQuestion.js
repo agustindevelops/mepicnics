@@ -2,15 +2,18 @@ import { Container, Paper } from "@mui/material";
 import Forms from "@components/BookingForm/Forms";
 import { makeStyles } from "@mui/styles";
 import { useTheme } from "@mui/material/styles";
+import Layout from "@components/Layout";
 
 const YourQuestion = () => {
   const classes = useStyles();
   return (
-    <Container>
-      <Paper className={classes.paper} elevation={3}>
-        <Forms.AskUs />
-      </Paper>
-    </Container>
+    <Layout>
+      <Container>
+        <Paper className={classes.paper} elevation={3}>
+          <Forms.AskUs />
+        </Paper>
+      </Container>
+    </Layout>
   );
 };
 

@@ -6,11 +6,12 @@ import SocialProof from "@components/HomePage/SocialProof";
 import { Container, Paper } from "@mui/material";
 import { makeStyles } from "@mui/styles";
 import { useTheme } from "@mui/material/styles";
+import Layout from "@components/Layout";
 
 const Homepage = () => {
   const classes = useStyles();
   return (
-    <>
+    <Layout>
       <Hero
         imgSrc="/homepage-hero.jpg"
         imgAlt="picnic set up on a park by the lake"
@@ -25,7 +26,7 @@ const Homepage = () => {
           <Valentine />
         </Paper>
       </Container>
-    </>
+    </Layout>
   );
 };
 

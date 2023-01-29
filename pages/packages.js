@@ -3,15 +3,18 @@ import Paper from "@mui/material/Paper";
 import Valentine from "@components/Package/Valentine";
 import { makeStyles } from "@mui/styles";
 import { useTheme } from "@mui/material/styles";
+import Layout from "@components/Layout";
 
 const PackagesPage = () => {
   const classes = useStyles();
   return (
-    <Container>
-      <Paper className={classes.paper} elevation={3}>
-        <Valentine />
-      </Paper>
-    </Container>
+    <Layout>
+      <Container>
+        <Paper className={classes.paper} elevation={3}>
+          <Valentine />
+        </Paper>
+      </Container>
+    </Layout>
   );
 };
 const useStyles = makeStyles(() => {

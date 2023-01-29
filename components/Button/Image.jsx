@@ -22,7 +22,7 @@ const ImageButton = styled(ButtonBase)(({ theme }) => ({
   height: 1100,
   [theme.breakpoints.down("sm")]: {
     width: "100% !important", // Overrides inline-style
-    height: 350,
+    height: 360,
   },
   "&:hover, &.Mui-focusVisible": {
     zIndex: 1,
@@ -45,7 +45,8 @@ const ImageSrc = styled("span")({
   top: 0,
   bottom: 0,
   backgroundSize: "cover",
-  backgroundPosition: "center 40%",
+  backgroundPosition: "center 50%",
+  width: "100%",
 });
 
 const ImageBackdrop = styled("span")(({ theme }) => ({

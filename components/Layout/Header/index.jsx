@@ -20,6 +20,7 @@ export const navLinks = [
   { title: `add-ons`, path: `/addons` },
   { title: `about us`, path: `/about-us` },
   { title: `contact`, path: `/contact` },
+  { title: `valentines`, path: `/valentines` },
   { title: `book here`, path: `/forms` },
 ];
 

@@ -5,18 +5,21 @@ import { useTheme } from "@mui/material/styles";
 import Grid from "@mui/material/Grid";
 import useMediaQuery from "@mui/material/useMediaQuery";
 import { Typography } from "@mui/material";
+import Layout from "@components/Layout";
 
 const AboutUs = () => {
   const classes = useStyles();
   const isDesktopView = useMediaQuery("(min-width:960px)");
   return (
-    <Container>
-      <Paper className={classes.paper} elevation={3}>
-        <Grid container>
-          {isDesktopView ? <DesktopView /> : <MobileView />}
-        </Grid>
-      </Paper>
-    </Container>
+    <Layout>
+      <Container>
+        <Paper className={classes.paper} elevation={3}>
+          <Grid container>
+            {isDesktopView ? <DesktopView /> : <MobileView />}
+          </Grid>
+        </Paper>
+      </Container>
+    </Layout>
   );
 };
 
@@ -54,7 +57,7 @@ const Title = () => <Typography variant={"h2"}>About Us</Typography>;
 const Description = () => (
   <Grid container spacing={2}>
     <Grid item>
-      <Typography variant={"subtitle1"}>
+      <Typography variant={"body1"}>
         Hey there! My name is Aniah McKenzie and I am the owner of M.E. Picnics.
         M.E. Picnics was first created in January of 2021 and meant to be the
         solution to the boredom of being trapped at home due to COVID-19. I had
@@ -68,14 +71,27 @@ const Description = () => (
       </Typography>
     </Grid>
     <Grid item>
-      <Typography variant={"subtitle1"}>What does M.E. stand for?</Typography>
+      <Typography variant={"subtitle1"} fontWeight={"bold"}>
+        What does M.E. stand for?
+      </Typography>
     </Grid>
     <Grid item>
-      <Typography variant={"subtitle1"}>
+      <Typography variant={"body1"}>
         The M.E. in M.E. Picnics stands for Morenitas’ Exquisite Picnics. The
         name was inspired by her mothers childhood nickname which means little
         brown girl in spanish. However it is pretty long so M.E. Picnics, the
         shortened version came to be.
+      </Typography>
+    </Grid>
+    <Grid item>
+      <Typography variant={"subtitle1"} fontWeight={"bold"}>
+        Where do we operate?
+      </Typography>
+    </Grid>
+    <Grid item>
+      <Typography variant={"body1"}>
+        We are based of San Antonio, but we are willing to travel to help make
+        your special day a tad bit more special.
       </Typography>
     </Grid>
   </Grid>

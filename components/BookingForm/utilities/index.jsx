@@ -25,8 +25,6 @@ const organizeData = (data, packagePrice) => {
   const items = [{ price: packagePrice, quantity: 1 }, ...listOfPrices];
   const extraInfo = {
     timeSlot: data.timeSlot,
-    firstInitial: data.firstInitial,
-    secondInitial: data.secondInitial,
     firstName: data.firstName,
     lastName: data.lastName,
     email: data.email,

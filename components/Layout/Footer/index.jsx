@@ -19,7 +19,7 @@ const Footer = () => {
           target="_blank"
           rel="noopener noreferrer"
         >
-          FB
+          Facebook
         </MuiNextLink>
         <MuiNextLink
           sx={{ textDecoration: "none", color: "common.white" }}
@@ -27,7 +27,7 @@ const Footer = () => {
           target="_blank"
           rel="noopener noreferrer"
         >
-          IG
+          Instagram
         </MuiNextLink>
         <MuiNextLink
           sx={{ textDecoration: "none", color: "common.white" }}
@@ -35,7 +35,7 @@ const Footer = () => {
           target="_blank"
           rel="noopener noreferrer"
         >
-          TT
+          Twitter
         </MuiNextLink>
       </Stack>
       <Typography align="center" color="common.white">

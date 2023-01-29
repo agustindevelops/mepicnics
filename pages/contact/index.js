@@ -3,46 +3,49 @@ import { useTheme } from "@mui/material/styles";
 import { Container, Paper, Typography } from "@mui/material";
 import Grid from "@mui/material/Grid";
 import Button from "@components/Button";
+import Layout from "@components/Layout";
 
 const ContactPage = () => {
   const classes = useStyles();
   return (
-    <Container>
-      <Paper className={classes.paper} elevation={3}>
-        <Grid container flexDirection={"column"} spacing={6}>
-          <Grid item>
-            <Typography variant={"h1"} align={"center"}>
-              Contact Us
-            </Typography>
+    <Layout>
+      <Container>
+        <Paper className={classes.paper} elevation={3}>
+          <Grid container flexDirection={"column"} spacing={6}>
+            <Grid item>
+              <Typography variant={"h1"} align={"center"}>
+                Contact Us
+              </Typography>
+            </Grid>
+            <Grid
+              item
+              container
+              flexDirection={"column"}
+              spacing={1}
+              alignContent={"center"}
+            >
+              <Grid item>
+                <InLine label={"Email:"} content={"me.picnics@gmail.com"} />
+              </Grid>
+              <Grid item>
+                <InLine label={"Phone:"} content={"(210) 802-5661"} />
+              </Grid>
+              <Grid item>
+                <InLine
+                  label={"If you have any questions, please let us know: "}
+                  content={
+                    <Button.Link
+                      title={"Ask a question!"}
+                      path={"/contact/yourQuestion"}
+                    />
+                  }
+                />
+              </Grid>
+            </Grid>
           </Grid>
-          <Grid
-            item
-            container
-            flexDirection={"column"}
-            spacing={1}
-            alignContent={"center"}
-          >
-            <Grid item>
-              <InLine label={"Email:"} content={"me.picnics@gmail.com"} />
-            </Grid>
-            <Grid item>
-              <InLine label={"Phone:"} content={"(210) 802-5661"} />
-            </Grid>
-            <Grid item>
-              <InLine
-                label={"If you have any questions, please let us know: "}
-                content={
-                  <Button.Link
-                    title={"Ask a question!"}
-                    path={"/contact/yourQuestion"}
-                  />
-                }
-              />
-            </Grid>
-          </Grid>
-        </Grid>
-      </Paper>
-    </Container>
+        </Paper>
+      </Container>
+    </Layout>
   );
 };
 
