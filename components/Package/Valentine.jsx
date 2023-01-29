@@ -1,7 +1,7 @@
 import CustomButton from "@components/Button";
 import { useRouter } from "next/router";
-import { Typography, Box, Button } from "@mui/material";
-import { red } from "@mui/material/colors";
+import { Box } from "@mui/material";
+import Button from "@components/Button";
 
 const Valentine = () => {
   const router = useRouter();
@@ -17,14 +17,7 @@ const Valentine = () => {
       />
 
       <Box textAlign={"center"}>
-        <Button
-          variant={"contained"}
-          onClick={() => router.push("/forms/valentine")}
-        >
-          <Typography variant={"h4"} color={red[500]}>
-            ♥ Valentines Day Special ♥
-          </Typography>
-        </Button>
+        <Button.Valentines />
       </Box>
     </Box>
   );

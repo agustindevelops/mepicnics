@@ -1,23 +1,27 @@
 import Grid from "@mui/material/Grid";
+import SeoHead from "./SeoHead";
 import Header from "@components/Layout/Header";
 import Footer from "@components/Layout/Footer";
 
 const Layout = ({ children }) => {
   return (
-    <Grid
-      container
-      flexDirection={"column"}
-      justifyContent={"space-between"}
-      minHeight={"100vh"}
-    >
-      <Grid item>
-        <Header />
+    <>
+      <SeoHead />
+      <Grid
+        container
+        flexDirection={"column"}
+        justifyContent={"space-between"}
+        minHeight={"100vh"}
+      >
+        <Grid item>
+          <Header />
+        </Grid>
+        <Grid item>{children}</Grid>
+        <Grid item>
+          <Footer />
+        </Grid>
       </Grid>
-      <Grid item>{children}</Grid>
-      <Grid item>
-        <Footer />
-      </Grid>
-    </Grid>
+    </>
   );
 };
 

@@ -17,7 +17,7 @@ const BenefitsSection = ({ imgSrc, imgAlt }) => {
         <Grid item xs={12} md={8}>
           <Typography variant={"h4"} align={"center"}>
             We Create Exquisite Picnics for Any Event, and Take Away the Stress
-            of Planning, so You Can Have Unforgettable Moments.
+            of Planning, so You Can Have Unforgettable Moments in San Antonio.
           </Typography>
         </Grid>
       </Grid>
