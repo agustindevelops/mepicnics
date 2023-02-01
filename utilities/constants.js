@@ -4,4 +4,5 @@ export const CATEGORIES = {
   floral: "Floral",
   food: "Food",
   drink: "Drink",
+  location: "Location",
 };
