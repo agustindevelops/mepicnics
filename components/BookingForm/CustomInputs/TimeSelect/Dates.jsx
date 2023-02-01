@@ -17,10 +17,7 @@ const Dates = ({ date, times, field }) => {
                 trigger();
               }}
               fullWidth
-              disabled={
-                isBooked ||
-                checkIfTooSoon(new Date(startTime), THIRTY_SIX_HOURS)
-              }
+              disabled={isBooked}
               color={field.value === id ? "secondary" : "primary"}
             >
               {`${displayTime(startTime, endTime)}`}

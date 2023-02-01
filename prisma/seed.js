@@ -13,8 +13,8 @@ const valentinesDates = [];
 dates.forEach((d) => {
   times.forEach(({ start, end }) => {
     valentinesDates.push({
-      startTime: new Date(2022, 1, d, start.hours, start.minutes),
-      endTime: new Date(2022, 1, d, end.hours, end.minutes),
+      startTime: new Date(2023, 1, d, start.hours, start.minutes),
+      endTime: new Date(2023, 1, d, end.hours, end.minutes),
     });
   });
 });
