@@ -5,27 +5,30 @@ import Typography from "@mui/material/Typography";
 import Layout from "@components/Layout";
 import { red } from "@mui/material/colors";
 import Button from "@components/Button";
+import Image from "next/image";
+import useMediaQuery from "@mui/material/useMediaQuery";
 
 const useStyles = makeStyles((theme) => ({
   header: {
     textAlign: "center",
-    padding: theme.spacing(8, 0, 4),
+    padding: theme.spacing(2, 0, 2),
   },
   title: {
     fontWeight: "bold",
     fontSize: "36px",
-    marginBottom: theme.spacing(1),
   },
   subTitle: {
     fontWeight: "bold",
     color: red[500],
     fontSize: "18px",
+    textAlign: "center",
+    marginBlock: "2rem",
   },
   paragraph: {
     fontSize: "18px",
   },
   main: {
-    padding: theme.spacing(8, 0, 6),
+    padding: theme.spacing(0, 0, 4),
   },
   list: {
     listStyle: "disc",
@@ -41,36 +44,75 @@ const useStyles = makeStyles((theme) => ({
 
 const ValentineSpecial = () => {
   const classes = useStyles();
+  const isDesktop = useMediaQuery("(min-width:600px)");
 
   return (
     <Layout>
       <header className={classes.header}>
+        <Image
+          src={`/circle-logo.png`}
+          loading="lazy"
+          width={"200rem"}
+          height={"200rem"}
+          style={{
+            borderBottomLeftRadius: 4,
+            borderBottomRightRadius: 4,
+            width: "20rem",
+          }}
+        />
         <Typography variant="h1" className={classes.title}>
-          MePicnics Valentine&apos;s Special
-        </Typography>
-        <Typography variant="h2" className={classes.subTitle}>
-          We worry about the details, so you don&apos;t have to! Make
-          Valentine&apos;s Day special and book a picnic with us!
+          Valentine&apos;s Special
         </Typography>
       </header>
       <main className={classes.main}>
         <Container maxWidth="sm">
+          <div
+            style={{
+              textAlign: "center",
+              position: "relative",
+            }}
+          >
+            <div
+              style={{
+                width: isDesktop ? 500 : "100%",
+                height: "100%",
+                color: "red",
+                position: "absolute",
+                backgroundColor: "rgb(255, 204, 188)",
+                top: isDesktop ? 25 : 10,
+                right: isDesktop ? -10 : -10,
+              }}
+            />
+            <Image
+              loader={myLoader}
+              src="valentine/setup.jpg"
+              alt=""
+              width={500}
+              height={500}
+              style={{ display: "block", margin: "auto", textAlign: "center" }}
+            />
+          </div>
+          <Typography variant="h2" className={classes.subTitle}>
+            We take care of the details, so you don&apos;t have to! Make
+            Valentine&apos;s Day special and book a picnic with us!
+          </Typography>
           <Typography variant="body1" className={classes.paragraph}>
             Celebrate your love this Valentine&apos;s Day with a romantic
             picnic. Our Valentine&apos;s special package includes everything you
             need for a perfect date in San Antonio, TX at beautiful San Pedro
-            Spring Park.
+            Springs Park.
           </Typography>
           <ul className={classes.list}>
-            <li>Exclusive picnic spot in a romantic setting</li>
             <li>Valentine&apos;s Decor</li>
             <li>Table, Dinnerware, & Glassware</li>
             <li>Curated Snack Board, Ice Bucket & Water</li>
             <li>Grandiose Fresh Floral Arrangement</li>
             <li>Waterfall Table Dècor</li>
             <li>&quot;We&apos;re not really strangers&quot; </li>
+            <li>Game basket</li>
             <li>Personalized Chalkboard</li>
             <li>Comfort Basket</li>
+            <li>Picnic spot in a romantic setting</li>
             <li>Pillow Seating & Rugs</li>
             <li>Sanitizer & Bug Spray</li>
             <li>Set Up & Clean Up</li>
@@ -87,6 +129,10 @@ const ValentineSpecial = () => {
       </main>
     </Layout>
   );
+};
+
+const myLoader = ({ src, width, quality }) => {
+  return `/${src}?w=${width}&q=${quality || 75}`;
 };
 
 export default ValentineSpecial;
