@@ -20,7 +20,7 @@ dates.forEach((d) => {
 });
 
 async function main() {
-  console.log(`Start seeding ...`);
+  console.info(`Start seeding ...`);
   for (const date of valentinesDates) {
     await prisma.valentineDate.create({
       data: date,
