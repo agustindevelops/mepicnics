@@ -9,8 +9,10 @@ import Masonry from "react-masonry-css";
 import Stack from "@mui/material/Stack";
 import { getProducts } from "pages/api/stripe/getProducts";
 import Layout from "@components/Layout";
+import { CATEGORIES } from "@utilities/constants";
+import { addonsByCategory } from "@utilities/array/reduce";
 
-const Addons = ({ additional = [] }) => {
+const Addons = ({ groupedAddons = {} }) => {
   const classes = useStyles();
   return (
     <Layout>
@@ -18,27 +20,44 @@ const Addons = ({ additional = [] }) => {
         <Paper className={classes.paper} elevation={3}>
           <Grid container spacing={2}>
             <Grid item>
-              <Typography variant={"h2"}>Addons</Typography>
+              <Typography variant={"h2"}>Add-ons</Typography>
             </Grid>
             <Grid item xs={12}>
-              <Masonry
-                breakpointCols={{
-                  default: 3,
-                  720: 2,
-                  480: 1,
-                }}
-                className="my-masonry-grid"
-                columnClassName="my-masonry-grid_column"
-              >
-                {additional.map((item, i) => (
-                  <Item {...item} key={`additional-items-${i}`} />
-                ))}
-              </Masonry>
+              {Object.entries(groupedAddons).map(([categoryKey, items]) => (
+                <Category
+                  key={categoryKey}
+                  items={items}
+                  categoryKey={categoryKey}
+                />
+              ))}
             </Grid>
           </Grid>
         </Paper>
       </Container>
     </Layout>
+  );
+};
+
+const Category = ({ categoryKey, items }) => {
+  return (
+    <>
+      <Typography variant={"h3"} textAlign={"center"} marginBottom={2}>
+        {CATEGORIES[categoryKey]}
+      </Typography>
+      <Masonry
+        breakpointCols={{
+          default: 3,
+          720: 2,
+          480: 1,
+        }}
+        className="my-masonry-grid"
+        columnClassName="my-masonry-grid_column"
+      >
+        {items.map((item, i) => (
+          <Item {...item} key={`additional-items-${i}`} />
+        ))}
+      </Masonry>
+    </>
   );
 };
 
@@ -76,19 +95,30 @@ export async function getStaticProps() {
 
   const additional = prices
     .filter(({ product }) =>
-      ["activity", "decor", "floral", "food", "drink"].includes(
-        product.metadata.category
-      )
+      Object.keys(CATEGORIES).includes(product.metadata.category)
     )
-    .map(({ product: { name, description, images }, unit_amount }) => ({
-      label: name,
-      description,
-      images,
-      cost: unit_amount,
-    }));
+    .map(
+      ({
+        product: {
+          name,
+          description,
+          images,
+          metadata: { category },
+        },
+        unit_amount,
+      }) => ({
+        label: name,
+        description,
+        images,
+        cost: unit_amount,
+        category,
+      })
+    );
+
+  const groupedAddons = additional.reduce(addonsByCategory, {});
 
   return {
-    props: { additional },
+    props: { groupedAddons },
   };
 }
 

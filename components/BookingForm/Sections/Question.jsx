@@ -58,8 +58,8 @@ const schema = yup.object().shape({
   textNumber: yup
     .string()
     .matches(/(?=.*?[A-Z0-9])[A-Z0-9 ()-]+/, "Must be only digits")
-    .min(17, "Must be exactly 10 digits")
-    .max(17, "Must be exactly 10 digits")
+    .min(15, "Must be exactly 10 digits")
+    .max(15, "Must be exactly 10 digits")
     .when("contactMethod", {
       is: "textNumber",
       then: yup.string().required("Phone Number Required"),

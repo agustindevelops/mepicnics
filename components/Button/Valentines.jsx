@@ -10,7 +10,7 @@ const Valentines = () => {
       onClick={() => router.push("/forms/valentine")}
     >
       <Typography variant={"h4"} color={red[500]}>
-        ♥ Valentines Day Special ♥
+        ♥ Book Here ♥
       </Typography>
     </Button>
   );

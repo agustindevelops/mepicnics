@@ -90,8 +90,8 @@ const Description = () => (
     </Grid>
     <Grid item>
       <Typography variant={"body1"}>
-        We are based of San Antonio, but we are willing to travel to help make
-        your special day a tad bit more special.
+        We are based in San Antonio, but we are willing to travel to help make
+        your day a tad bit more special.
       </Typography>
     </Grid>
   </Grid>
