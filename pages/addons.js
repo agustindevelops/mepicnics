@@ -20,7 +20,7 @@ const Addons = ({ groupedAddons = {} }) => {
         <Paper className={classes.paper} elevation={3}>
           <Grid container spacing={2}>
             <Grid item>
-              <Typography variant={"h2"}>Addons</Typography>
+              <Typography variant={"h2"}>Add-ons</Typography>
             </Grid>
             <Grid item xs={12}>
               {Object.entries(groupedAddons).map(([categoryKey, items]) => (

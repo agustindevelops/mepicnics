@@ -11,7 +11,7 @@ const data = [
   },
   {
     id: 2,
-    title: "Addons",
+    title: "Add-ons",
     description: "Spice Up Your Picnic With Unique Activities and Food",
     Icon: WineBarTwoToneIcon,
   },

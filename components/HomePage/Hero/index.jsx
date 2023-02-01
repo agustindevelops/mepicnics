@@ -12,7 +12,7 @@ const Hero = ({ imgSrc, imgAlt, title, subtitle }) => {
       sx={{
         position: `relative`,
         height: "100vh",
-        width: `99vw`,
+        width: `auto`,
         overflow: `hidden`,
       }}
     >

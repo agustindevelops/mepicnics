@@ -7,17 +7,19 @@ import {
   useTheme,
 } from "@mui/material";
 import ImageCard from "./ImageCard";
-import data from "./data";
+import defaultData from "./data";
 
-const SocialProof = () => {
+const SocialProof = ({ title, data = defaultData }) => {
   const theme = useTheme();
   const showText = useMediaQuery(theme.breakpoints.up("sm"));
 
   return (
     <Container sx={{ my: 15 }}>
-      <Typography variant={"h2"} textAlign="center" sx={{ mb: 10 }}>
-        Our Happy Customers!
-      </Typography>
+      {title && (
+        <Typography variant={"h2"} textAlign="center" sx={{ mb: 10 }}>
+          {title}
+        </Typography>
+      )}
       {typeof window !== "undefined" &&
         (showText ? (
           <DesktopCarousel data={data} />
@@ -46,31 +48,33 @@ const DesktopCarousel = ({ data }) => (
   </Grid>
 );
 
-const MobileCarousel = ({ data }) => (
-  <Carousel
-    navButtonsProps={{
-      style: {
-        backgroundColor: "cornflowerblue",
-        bottom: "0",
-        top: "unset",
-      },
-    }}
-    animation={"slide"}
-    duration={1000}
-  >
-    {data.map(({ id, title, image }) => (
-      <Grid
-        container
-        spacing={2}
-        key={`carousel-card-${id}`}
-        justifyContent={"space-evenly"}
-      >
-        <Grid container item justifyContent={"center"} xs={12}>
-          <ImageCard name={title} image={image} />
+export const MobileCarousel = ({ data, settings }) => {
+  return (
+    <Carousel
+      navButtonsProps={{
+        style: {
+          backgroundColor: "cornflowerblue",
+          bottom: "0",
+          top: "unset",
+        },
+      }}
+      animation={"slide"}
+      duration={1000}
+    >
+      {data.map(({ id, title, image }) => (
+        <Grid
+          container
+          spacing={2}
+          key={`carousel-card-${id}`}
+          justifyContent={"space-evenly"}
+        >
+          <Grid container item justifyContent={"center"} xs={12}>
+            <ImageCard name={title} image={image} />
+          </Grid>
         </Grid>
-      </Grid>
-    ))}
-  </Carousel>
-);
+      ))}
+    </Carousel>
+  );
+};
 
 export default SocialProof;

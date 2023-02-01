@@ -72,7 +72,7 @@ const Valentine = () => {
             <li>Curated Snack Board, Ice Bucket & Water</li>
             <li>Grandiose Fresh Floral Arrangement</li>
             <li>Waterfall Table Dècor</li>
-            <li>&quot;We&apos;re not really strangers&quot; </li>
+            <li>&quot;We&apos;re not really strangers&quot; card game</li>
             <li>Game basket</li>
             <li>Personalized Chalkboard</li>
             <li>Comfort Basket</li>
