@@ -47,6 +47,7 @@ const Hero = ({ imgSrc, imgAlt, title, subtitle }) => {
               borderBottomRightRadius: 4,
               width: "20rem",
             }}
+            alt={"m.e.picnics logo"}
             priority={true}
           />
           {/*<Typography*/}

@@ -18,6 +18,7 @@ const Valentine = () => {
           loading="lazy"
           width={"200rem"}
           height={"200rem"}
+          alt={"m.e.picnics logo"}
           style={{
             borderBottomLeftRadius: 4,
             borderBottomRightRadius: 4,
