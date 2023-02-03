@@ -29,6 +29,7 @@ const PhotoStrip = () => {
             alt={image}
             layout="fill"
             objectFit={"cover"}
+            loading="lazy"
           />
         </div>
       ))}

@@ -12,7 +12,13 @@ const BenefitsSection = ({ imgSrc, imgAlt }) => {
         alignItems={"center"}
       >
         <Grid item xs={12} md={4} sx={{ position: "relative" }}>
-          <Image src={imgSrc} alt={imgAlt} height={"700px"} width={"500px"} />
+          <Image
+            src={imgSrc}
+            alt={imgAlt}
+            height={"700px"}
+            width={"500px"}
+            loading={"lazy"}
+          />
         </Grid>
         <Grid item xs={12} md={8}>
           <Typography variant={"h4"} align={"center"}>

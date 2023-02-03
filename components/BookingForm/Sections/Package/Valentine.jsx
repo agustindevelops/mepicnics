@@ -54,6 +54,7 @@ const Valentine = () => {
               width={500}
               height={500}
               style={{ display: "block", margin: "auto", textAlign: "center" }}
+              loading="lazy"
             />
           </div>
           <Typography variant="h2" className={classes.subTitle}>
