@@ -2,7 +2,7 @@ import Hero from "@components/HomePage/Hero";
 import Benefits from "@components/HomePage/BenefitsSection";
 import Valentine from "@components/Package/Valentine";
 import IconBenefits from "@components/HomePage/IconBenefits";
-import SocialProof, { MobileCarousel } from "@components/HomePage/SocialProof";
+import SocialProof from "@components/HomePage/SocialProof";
 import { Container, Paper } from "@mui/material";
 import { makeStyles } from "@mui/styles";
 import { useTheme } from "@mui/material/styles";
