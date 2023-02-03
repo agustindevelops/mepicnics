@@ -16,7 +16,13 @@ const Hero = ({ imgSrc, imgAlt, title, subtitle }) => {
         overflow: `hidden`,
       }}
     >
-      <Image src={imgSrc} alt={imgAlt} layout="fill" objectFit="cover" />
+      <Image
+        src={imgSrc}
+        alt={imgAlt}
+        layout="fill"
+        objectFit="cover"
+        loading={"lazy"}
+      />
       <Grid
         container
         sx={{
@@ -34,7 +40,6 @@ const Hero = ({ imgSrc, imgAlt, title, subtitle }) => {
         >
           <Image
             src={`/circle-logo.png`}
-            loading="lazy"
             width={"200rem"}
             height={"200rem"}
             style={{
@@ -42,6 +47,7 @@ const Hero = ({ imgSrc, imgAlt, title, subtitle }) => {
               borderBottomRightRadius: 4,
               width: "20rem",
             }}
+            priority={true}
           />
           {/*<Typography*/}
           {/*  variant="h1"*/}
