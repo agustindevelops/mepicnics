@@ -21,7 +21,7 @@ const Hero = ({ imgSrc, imgAlt, title, subtitle }) => {
         alt={imgAlt}
         layout="fill"
         objectFit="cover"
-        loading={"lazy"}
+        priority={true}
       />
       <Grid
         container
