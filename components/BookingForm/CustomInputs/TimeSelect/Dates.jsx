@@ -17,7 +17,10 @@ const Dates = ({ date, times, field }) => {
                 trigger();
               }}
               fullWidth
-              disabled={isBooked}
+              disabled={
+                isBooked ||
+                checkIfTooSoon(new Date(startTime), THIRTY_SIX_HOURS)
+              }
               color={field.value === id ? "secondary" : "primary"}
             >
               {`${displayTime(startTime, endTime)}`}
@@ -33,7 +36,7 @@ const THIRTY_SIX_HOURS = 36 * 60 * 60 * 1000;
 
 const checkIfTooSoon = (date = new Date(), timeRestriction = 0) => {
   const today = new Date();
-  const diff = today.getTime() - date.getTime();
+  const diff = date.getTime() - today.getTime();
   return diff < timeRestriction;
 };
 
